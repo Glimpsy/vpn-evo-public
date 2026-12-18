@@ -7,6 +7,16 @@
 
 Версия **1.3.0** · [Последний релиз](https://github.com/Glimpsy/vpn-evo-public/releases/latest) · [Все версии](https://github.com/Glimpsy/vpn-evo-public/releases)
 
+## Как выглядит VPN Evo
+
+<p align="center">
+  <a href="assets/screenshots/main.png"><img src="assets/screenshots/main.png" width="32%" alt="Главный экран с выбранными Telegram и YouTube, кнопкой «Авто» и пингом серверов"></a>
+  <a href="assets/screenshots/auto-connect.png"><img src="assets/screenshots/auto-connect.png" width="32%" alt="Автоподключение в режиме «Свои приложения» с предварительным пингом серверов"></a>
+  <a href="assets/screenshots/routing.png"><img src="assets/screenshots/routing.png" width="32%" alt="Маршрутизация по маскам ссылок с исключениями для сайтов банков"></a>
+</p>
+
+*Версия для Windows с демонстрационной подпиской. Нажмите на скриншот, чтобы увеличить.*
+
 ## Что делает «Авто»
 
 У сервера самый низкий пинг в списке, а YouTube не открывается? Сортировать список и перебирать серверы вручную не придётся. Evo учитывает задержку и историю удачных подключений, затем проверяет доступ к сервисам через VPN. Если проверка не прошла, Evo пробует следующий сервер.
